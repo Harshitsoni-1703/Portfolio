@@ -23,7 +23,7 @@ Technical Skills: Detailed breakdown of Frontend (HTML/CSS/JS) and Programming (
 +2
 
 
-Educational Journey: Timeline featuring my B.Tech at SMS Varanasi and Intermediate from UP Board (72%).
+Educational Journey: Timeline featuring my B.Tech at SMS Lucknow and Intermediate from UP Board (72%).
 +3
 
 Featured Projects:
